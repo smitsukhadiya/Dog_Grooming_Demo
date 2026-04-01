@@ -1,0 +1,1250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>K-9 to 5 Mobile Dog Grooming | Abilene, TX</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --cream: #faf7f2;
+    --warm: #f5efe4;
+    --brown: #5c3d2e;
+    --brown-mid: #8b5e3c;
+    --brown-light: #c4956a;
+    --green: #3d6b4f;
+    --green-light: #6a9e7f;
+    --green-pale: #e8f0eb;
+    --orange: #e07b3a;
+    --orange-light: #f5c4a0;
+    --text: #2d2016;
+    --text-muted: #8a7060;
+    --white: #ffffff;
+    --border: rgba(92, 61, 46, 0.12);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 4rem;
+    background: rgba(250, 247, 242, 0.94);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .logo-paw {
+    width: 38px; height: 38px;
+    background: var(--orange);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+  }
+
+  .logo-name {
+    font-family: 'Fraunces', serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--brown);
+    line-height: 1;
+  }
+
+  .logo-name span {
+    display: block;
+    font-size: 0.7rem;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 500;
+    color: var(--text-muted);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-top: 2px;
+  }
+
+  .nav-links { display: flex; gap: 2rem; list-style: none; align-items: center; }
+  .nav-links a {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--brown); }
+
+  .nav-cta {
+    background: var(--green) !important;
+    color: white !important;
+    padding: 0.6rem 1.4rem;
+    border-radius: 100px !important;
+    font-weight: 600 !important;
+  }
+  .nav-cta:hover { background: var(--brown) !important; color: white !important; }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    padding-top: 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    overflow: hidden;
+  }
+
+  .hero-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 4rem 4rem 4rem 5rem;
+    background: var(--cream);
+    position: relative;
+  }
+
+  /* Decorative dots */
+  .hero-left::before {
+    content: '';
+    position: absolute;
+    top: 120px;
+    right: 40px;
+    width: 120px;
+    height: 120px;
+    background-image: radial-gradient(var(--brown-light) 1.5px, transparent 1.5px);
+    background-size: 12px 12px;
+    opacity: 0.3;
+    border-radius: 50%;
+  }
+
+  .hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--green-pale);
+    color: var(--green);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.4rem 1rem;
+    border-radius: 100px;
+    margin-bottom: 1.5rem;
+    width: fit-content;
+  }
+
+  .hero h1 {
+    font-family: 'Fraunces', serif;
+    font-size: 4rem;
+    font-weight: 600;
+    line-height: 1.1;
+    color: var(--brown);
+    margin-bottom: 1.5rem;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    font-weight: 300;
+    color: var(--orange);
+  }
+
+  .hero h1 .green { color: var(--green); }
+
+  .hero-desc {
+    font-size: 1rem;
+    color: var(--text-muted);
+    line-height: 1.8;
+    max-width: 400px;
+    margin-bottom: 2rem;
+    font-weight: 400;
+  }
+
+  .hero-btns { display: flex; gap: 1rem; align-items: center; margin-bottom: 3rem; flex-wrap: wrap; }
+
+  .btn-primary {
+    background: var(--green);
+    color: white;
+    padding: 0.9rem 2rem;
+    border-radius: 100px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.15s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .btn-primary:hover { background: var(--brown); transform: translateY(-2px); }
+
+  .btn-secondary {
+    color: var(--brown);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: gap 0.2s;
+    border-bottom: 2px solid var(--orange-light);
+    padding-bottom: 2px;
+  }
+  .btn-secondary:hover { gap: 10px; border-color: var(--orange); }
+
+  .hero-trust {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .trust-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .trust-icon {
+    width: 28px; height: 28px;
+    background: var(--warm);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    border: 1px solid var(--border);
+  }
+
+  /* HERO RIGHT */
+  .hero-right {
+    background: var(--warm);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .hero-right::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(circle at 30% 30%, rgba(224, 123, 58, 0.1) 0%, transparent 50%),
+      radial-gradient(circle at 70% 70%, rgba(61, 107, 79, 0.08) 0%, transparent 50%);
+  }
+
+  .hero-card-main {
+    width: 300px;
+    background: white;
+    border-radius: 24px;
+    padding: 2rem;
+    box-shadow: 0 20px 60px rgba(92,61,46,0.12);
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero-card-main .dog-icon {
+    font-size: 4rem;
+    display: block;
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+
+  .hero-card-main h3 {
+    font-family: 'Fraunces', serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--brown);
+    text-align: center;
+    margin-bottom: 0.3rem;
+  }
+
+  .hero-card-main p {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    text-align: center;
+    margin-bottom: 1.5rem;
+  }
+
+  .card-features {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+
+  .card-feature {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.85rem;
+    color: var(--text);
+    font-weight: 500;
+  }
+
+  .cf-dot {
+    width: 8px; height: 8px;
+    background: var(--orange);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .hero-card-float1 {
+    position: absolute;
+    top: 80px;
+    right: 60px;
+    background: var(--green);
+    color: white;
+    border-radius: 16px;
+    padding: 0.8rem 1rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    z-index: 2;
+    box-shadow: 0 8px 24px rgba(61,107,79,0.3);
+  }
+
+  .hero-card-float1 strong { display: block; font-size: 1.1rem; }
+
+  .hero-card-float2 {
+    position: absolute;
+    bottom: 100px;
+    left: 40px;
+    background: white;
+    border-radius: 16px;
+    padding: 0.8rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 8px 24px rgba(92,61,46,0.1);
+    z-index: 2;
+  }
+
+  .float2-icon {
+    width: 36px; height: 36px;
+    background: var(--orange-light);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+  }
+
+  .float2-text strong {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text);
+  }
+
+  .float2-text span {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+  }
+
+  /* WAVE DIVIDER */
+  .wave {
+    background: var(--green);
+    padding: 2rem 5rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    clip-path: polygon(0 20%, 100% 0%, 100% 80%, 0% 100%);
+    padding: 4rem 5rem;
+    margin: -1px 0;
+  }
+
+  .wave-stat { text-align: center; }
+
+  .wave-num {
+    font-family: 'Fraunces', serif;
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: white;
+    display: block;
+    line-height: 1;
+  }
+
+  .wave-label {
+    font-size: 0.78rem;
+    color: rgba(255,255,255,0.7);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-top: 4px;
+  }
+
+  /* SERVICES */
+  .services {
+    padding: 7rem 5rem;
+    background: var(--cream);
+  }
+
+  .section-eyebrow {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--orange);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 0.8rem;
+  }
+
+  .section-title {
+    font-family: 'Fraunces', serif;
+    font-size: 2.8rem;
+    font-weight: 600;
+    color: var(--brown);
+    line-height: 1.15;
+    margin-bottom: 0.5rem;
+  }
+
+  .section-title em { font-style: italic; font-weight: 300; color: var(--green); }
+
+  .section-sub {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    max-width: 500px;
+    line-height: 1.7;
+    margin-bottom: 3.5rem;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .service-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    border: 1px solid var(--border);
+    transition: transform 0.25s, box-shadow 0.25s;
+    cursor: pointer;
+  }
+
+  .service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 24px 48px rgba(92,61,46,0.1);
+  }
+
+  .service-emoji {
+    font-size: 2.5rem;
+    display: block;
+    margin-bottom: 1rem;
+  }
+
+  .service-name {
+    font-family: 'Fraunces', serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--brown);
+    margin-bottom: 0.5rem;
+  }
+
+  .service-desc {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.7;
+    margin-bottom: 1.2rem;
+  }
+
+  .service-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .service-price {
+    font-family: 'Fraunces', serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--green);
+  }
+
+  .service-tag {
+    font-size: 0.72rem;
+    font-weight: 600;
+    background: var(--green-pale);
+    color: var(--green);
+    padding: 0.3rem 0.8rem;
+    border-radius: 100px;
+    letter-spacing: 0.05em;
+  }
+
+  /* WHY US */
+  .why {
+    padding: 6rem 5rem;
+    background: var(--warm);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+
+  .why-left h2 {
+    font-family: 'Fraunces', serif;
+    font-size: 2.8rem;
+    font-weight: 600;
+    color: var(--brown);
+    line-height: 1.15;
+    margin-bottom: 1.2rem;
+  }
+
+  .why-left h2 em { font-style: italic; font-weight: 300; color: var(--orange); }
+
+  .why-left p {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    line-height: 1.8;
+    margin-bottom: 2rem;
+  }
+
+  .why-features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem;
+  }
+
+  .why-feature {
+    background: white;
+    border-radius: 16px;
+    padding: 1.2rem;
+    border: 1px solid var(--border);
+  }
+
+  .why-feature-icon {
+    font-size: 1.5rem;
+    margin-bottom: 0.6rem;
+    display: block;
+  }
+
+  .why-feature-title {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--brown);
+    margin-bottom: 0.3rem;
+  }
+
+  .why-feature-desc {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+
+  .why-right {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .why-visual {
+    background: white;
+    border-radius: 20px;
+    padding: 2.5rem;
+    border: 1px solid var(--border);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .why-visual::before {
+    content: '';
+    position: absolute;
+    top: -30px; right: -30px;
+    width: 100px; height: 100px;
+    background: var(--orange-light);
+    border-radius: 50%;
+    opacity: 0.5;
+  }
+
+  .why-visual-icon { font-size: 4rem; display: block; margin-bottom: 1rem; position: relative; z-index: 1; }
+
+  .why-visual h3 {
+    font-family: 'Fraunces', serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--brown);
+    margin-bottom: 0.4rem;
+    position: relative;
+    z-index: 1;
+  }
+
+  .why-visual p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    position: relative;
+    z-index: 1;
+  }
+
+  .owner-card {
+    background: var(--green);
+    border-radius: 20px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .owner-avatar {
+    width: 52px; height: 52px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    flex-shrink: 0;
+  }
+
+  .owner-info strong {
+    display: block;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 2px;
+  }
+
+  .owner-info span {
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.75);
+  }
+
+  /* TESTIMONIALS */
+  .testimonials {
+    padding: 7rem 5rem;
+    background: var(--cream);
+  }
+
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .testimonial-card {
+    background: white;
+    border-radius: 20px;
+    padding: 1.8rem;
+    border: 1px solid var(--border);
+    position: relative;
+    transition: transform 0.2s;
+  }
+
+  .testimonial-card:hover { transform: translateY(-3px); }
+
+  .t-paw {
+    font-size: 2rem;
+    opacity: 0.15;
+    position: absolute;
+    top: 1.2rem;
+    right: 1.2rem;
+  }
+
+  .stars {
+    color: var(--orange);
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+  }
+
+  .testimonial-text {
+    font-family: 'Fraunces', serif;
+    font-size: 0.95rem;
+    font-style: italic;
+    color: var(--brown);
+    line-height: 1.75;
+    margin-bottom: 1.5rem;
+    font-weight: 400;
+  }
+
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+  }
+
+  .author-avatar {
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: white;
+    flex-shrink: 0;
+  }
+
+  .av1 { background: var(--orange); }
+  .av2 { background: var(--green); }
+  .av3 { background: var(--brown-mid); }
+
+  .author-name {
+    font-weight: 600;
+    font-size: 0.88rem;
+    color: var(--text);
+  }
+
+  .author-pet {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+  }
+
+  /* BOOKING */
+  .booking {
+    padding: 7rem 5rem;
+    background: var(--warm);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: start;
+  }
+
+  .booking-left h2 {
+    font-family: 'Fraunces', serif;
+    font-size: 2.8rem;
+    font-weight: 600;
+    color: var(--brown);
+    line-height: 1.15;
+    margin-bottom: 1rem;
+  }
+
+  .booking-left h2 em { font-style: italic; font-weight: 300; color: var(--green); }
+
+  .booking-left p {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    line-height: 1.8;
+    margin-bottom: 2rem;
+  }
+
+  .contact-info { display: flex; flex-direction: column; gap: 1rem; }
+
+  .contact-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.88rem;
+    color: var(--text);
+    font-weight: 500;
+  }
+
+  .contact-icon {
+    width: 38px; height: 38px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+  }
+
+  .booking-form {
+    background: white;
+    border-radius: 24px;
+    padding: 2.5rem;
+    border: 1px solid var(--border);
+    box-shadow: 0 12px 40px rgba(92,61,46,0.07);
+  }
+
+  .booking-form h3 {
+    font-family: 'Fraunces', serif;
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: var(--brown);
+    margin-bottom: 1.5rem;
+  }
+
+  .form-group { margin-bottom: 1.1rem; }
+
+  .form-group label {
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 0.4rem;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1.5px solid rgba(92,61,46,0.12);
+    border-radius: 10px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.88rem;
+    color: var(--text);
+    background: var(--cream);
+    outline: none;
+    transition: border-color 0.2s;
+    appearance: none;
+  }
+
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus { border-color: var(--green); background: white; }
+
+  .form-group input::placeholder { color: var(--text-muted); opacity: 0.6; }
+  .form-group textarea { resize: none; height: 80px; }
+
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+  .submit-btn {
+    width: 100%;
+    background: var(--green);
+    color: white;
+    border: none;
+    padding: 1rem;
+    border-radius: 100px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    margin-top: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .submit-btn:hover { background: var(--brown); transform: translateY(-1px); }
+
+  /* FOOTER */
+  footer {
+    background: var(--brown);
+    padding: 3rem 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .footer-logo {
+    font-family: 'Fraunces', serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: white;
+  }
+
+  .footer-copy { font-size: 0.82rem; color: rgba(255,255,255,0.5); }
+
+  .footer-social { display: flex; gap: 0.8rem; }
+
+  .social-btn {
+    width: 36px; height: 36px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+
+  .social-btn:hover { background: rgba(255,255,255,0.2); }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+  }
+
+  .hero-card-main { animation: float 4s ease-in-out infinite; }
+  .hero-tag { animation: fadeUp 0.6s ease 0.1s both; }
+  .hero h1 { animation: fadeUp 0.6s ease 0.2s both; }
+  .hero-desc { animation: fadeUp 0.6s ease 0.3s both; }
+  .hero-btns { animation: fadeUp 0.6s ease 0.4s both; }
+  .hero-trust { animation: fadeUp 0.6s ease 0.5s both; }
+
+  /* RESPONSIVE */
+  @media (max-width: 900px) {
+    nav { padding: 1rem 1.5rem; }
+    .nav-links { display: none; }
+    .hero { grid-template-columns: 1fr; min-height: auto; }
+    .hero-left { padding: 3rem 1.5rem; }
+    .hero h1 { font-size: 2.8rem; }
+    .hero-right { height: 380px; }
+    .wave { padding: 3rem 1.5rem; flex-wrap: wrap; gap: 1.5rem; }
+    .services { padding: 4rem 1.5rem; }
+    .services-grid { grid-template-columns: 1fr; }
+    .why { grid-template-columns: 1fr; padding: 4rem 1.5rem; gap: 3rem; }
+    .why-features { grid-template-columns: 1fr; }
+    .testimonials { padding: 4rem 1.5rem; }
+    .testimonials-grid { grid-template-columns: 1fr; }
+    .booking { grid-template-columns: 1fr; padding: 4rem 1.5rem; gap: 3rem; }
+    footer { padding: 2rem 1.5rem; flex-direction: column; gap: 1rem; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">
+    <div class="logo-paw">🐾</div>
+    <div class="logo-name">
+      K-9 to 5
+      <span>Mobile Dog Grooming</span>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#booking" class="nav-cta">Book Now</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-tag">🐕 Abilene's Mobile Dog Grooming</div>
+    <h1>We Come<br>To <em>You</em> &<br><span class="green">Your Pup</span></h1>
+    <p class="hero-desc">No car rides, no waiting rooms, no stress for your dog. Whitney brings 15+ years of professional grooming experience right to your driveway in Abilene, TX.</p>
+    <div class="hero-btns">
+      <a href="#booking" class="btn-primary">🐾 Book a Groom</a>
+      <a href="#services" class="btn-secondary">See Services →</a>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-item">
+        <div class="trust-icon">⭐</div>
+        5-Star Rated
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">🏠</div>
+        We Come To You
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">💛</div>
+        All Breeds
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-card-main">
+      <span class="dog-icon">🐶</span>
+      <h3>Pamper Your Pup</h3>
+      <p>Professional grooming at your door</p>
+      <div class="card-features">
+        <div class="card-feature"><div class="cf-dot"></div>No travel stress for your dog</div>
+        <div class="card-feature"><div class="cf-dot"></div>One-on-one attention</div>
+        <div class="card-feature"><div class="cf-dot"></div>All breeds, all sizes</div>
+        <div class="card-feature"><div class="cf-dot"></div>Fully equipped mobile van</div>
+      </div>
+    </div>
+    <div class="hero-card-float1">
+      <strong>15+</strong>
+      Years Experience
+    </div>
+    <div class="hero-card-float2">
+      <div class="float2-icon">📍</div>
+      <div class="float2-text">
+        <strong>Serving Abilene & Surrounding Areas</strong>
+        <span>We come to your door!</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS WAVE -->
+<div class="wave">
+  <div class="wave-stat">
+    <span class="wave-num">15+</span>
+    <div class="wave-label">Years Experience</div>
+  </div>
+  <div class="wave-stat">
+    <span class="wave-num">1K+</span>
+    <div class="wave-label">Happy Pups</div>
+  </div>
+  <div class="wave-stat">
+    <span class="wave-num">5★</span>
+    <div class="wave-label">Average Rating</div>
+  </div>
+  <div class="wave-stat">
+    <span class="wave-num">100%</span>
+    <div class="wave-label">Mobile Service</div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-eyebrow">What We Offer</div>
+  <h2 class="section-title">Grooming Services<br>Your Dog Will <em>Love</em></h2>
+  <p class="section-sub">From a quick bath to a full glamour groom — we offer everything your furry friend needs to look and feel amazing.</p>
+  <div class="services-grid">
+    <div class="service-card">
+      <span class="service-emoji">🛁</span>
+      <div class="service-name">Bath & Brush</div>
+      <p class="service-desc">Full shampoo, conditioning, blow dry, and thorough brush out. Your dog comes out clean, fluffy and smelling amazing.</p>
+      <div class="service-footer">
+        <div class="service-price">From $50</div>
+        <div class="service-tag">Most Popular</div>
+      </div>
+    </div>
+    <div class="service-card">
+      <span class="service-emoji">✂️</span>
+      <div class="service-name">Full Groom</div>
+      <p class="service-desc">Complete grooming package — bath, brush, haircut, nail trim, ear cleaning, and finishing touches. The full works!</p>
+      <div class="service-footer">
+        <div class="service-price">From $75</div>
+        <div class="service-tag">Best Value</div>
+      </div>
+    </div>
+    <div class="service-card">
+      <span class="service-emoji">💅</span>
+      <div class="service-name">Nail Trim</div>
+      <p class="service-desc">Quick, safe nail trimming for dogs of all sizes. Keeps your pup comfortable and your floors scratch-free!</p>
+      <div class="service-footer">
+        <div class="service-price">From $15</div>
+        <div class="service-tag">Quick Service</div>
+      </div>
+    </div>
+    <div class="service-card">
+      <span class="service-emoji">🐩</span>
+      <div class="service-name">Breed Style Cut</div>
+      <p class="service-desc">Breed-specific styling for poodles, doodles, shih tzus, and more. We know exactly how each breed should look.</p>
+      <div class="service-footer">
+        <div class="service-price">From $85</div>
+        <div class="service-tag">Specialty</div>
+      </div>
+    </div>
+    <div class="service-card">
+      <span class="service-emoji">👂</span>
+      <div class="service-name">Ear Cleaning</div>
+      <p class="service-desc">Gentle and thorough ear cleaning to prevent infections and keep your dog healthy and comfortable.</p>
+      <div class="service-footer">
+        <div class="service-price">From $10</div>
+        <div class="service-tag">Add-On</div>
+      </div>
+    </div>
+    <div class="service-card">
+      <span class="service-emoji">🌟</span>
+      <div class="service-name">Puppy's First Groom</div>
+      <p class="service-desc">A gentle, fun first grooming experience for puppies. We make sure they feel safe and enjoy every step!</p>
+      <div class="service-footer">
+        <div class="service-price">From $45</div>
+        <div class="service-tag">Puppies</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why" id="why">
+  <div class="why-left">
+    <div class="section-eyebrow">Why Choose Us</div>
+    <h2>Grooming That Puts<br>Your Dog <em>First</em></h2>
+    <p>Whitney has been grooming dogs in Abilene for over 15 years. Every dog gets one-on-one attention in a calm, stress-free environment — right at your home.</p>
+    <div class="why-features">
+      <div class="why-feature">
+        <span class="why-feature-icon">🏠</span>
+        <div class="why-feature-title">We Come To You</div>
+        <div class="why-feature-desc">No stressful car rides or noisy salons</div>
+      </div>
+      <div class="why-feature">
+        <span class="why-feature-icon">🐾</span>
+        <div class="why-feature-title">All Breeds Welcome</div>
+        <div class="why-feature-desc">From chihuahuas to great danes</div>
+      </div>
+      <div class="why-feature">
+        <span class="why-feature-icon">💛</span>
+        <div class="why-feature-title">Gentle & Caring</div>
+        <div class="why-feature-desc">Patient with anxious or senior dogs</div>
+      </div>
+      <div class="why-feature">
+        <span class="why-feature-icon">🧼</span>
+        <div class="why-feature-title">Pet-Safe Products</div>
+        <div class="why-feature-desc">Only safe, quality shampoos used</div>
+      </div>
+    </div>
+  </div>
+  <div class="why-right">
+    <div class="why-visual">
+      <span class="why-visual-icon">🚐</span>
+      <h3>Fully Equipped Mobile Van</h3>
+      <p>Everything needed for a full groom — right in our van, parked at your door.</p>
+    </div>
+    <div class="owner-card">
+      <div class="owner-avatar">🧑</div>
+      <div class="owner-info">
+        <strong>Whitney Rosales — Owner & Groomer</strong>
+        <span>15+ years experience · Abilene, TX · Trusted by hundreds of families</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="reviews">
+  <div class="section-eyebrow">Happy Clients</div>
+  <h2 class="section-title">Dogs & Their <em>Humans</em> Love Us</h2>
+  <div class="testimonials-grid">
+    <div class="testimonial-card">
+      <div class="t-paw">🐾</div>
+      <div class="stars">★★★★★</div>
+      <p class="testimonial-text">"Whitney is absolutely amazing with my Saint Bernard. He used to hate grooming but she calms him down so quickly. She's reliable, on time, and does a phenomenal job every time!"</p>
+      <div class="testimonial-author">
+        <div class="author-avatar av1">PS</div>
+        <div>
+          <div class="author-name">Patricia S.</div>
+          <div class="author-pet">Owner of Bruno, Saint Bernard 🐕</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="t-paw">🐾</div>
+      <div class="stars">★★★★★</div>
+      <p class="testimonial-text">"I give her the door code for when we're at work. She is so trustworthy and dependable. My dogs look and smell absolutely phenomenal when she's done. Will never use anyone else!"</p>
+      <div class="testimonial-author">
+        <div class="author-avatar av2">SM</div>
+        <div>
+          <div class="author-name">Sarah M.</div>
+          <div class="author-pet">Owner of Bichon & Toy Poodle 🐩</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="t-paw">🐾</div>
+      <div class="stars">★★★★★</div>
+      <p class="testimonial-text">"The mobile service is so convenient for busy pet owners like me. My dog used to get anxious at salons but is totally calm with Whitney. She's patient, kind, and incredibly skilled!"</p>
+      <div class="testimonial-author">
+        <div class="author-avatar av3">JR</div>
+        <div>
+          <div class="author-name">James R.</div>
+          <div class="author-pet">Owner of Max, Golden Retriever 🐕</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking" id="booking">
+  <div class="booking-left">
+    <div class="section-eyebrow">Book a Groom</div>
+    <h2>Ready to Pamper<br>Your <em>Pup?</em></h2>
+    <p>Book your mobile grooming appointment today! Whitney comes to you — just pick a time that works and we'll take care of the rest.</p>
+    <div class="contact-info">
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        (325) 669-7917
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        Serving Abilene, TX & surrounding areas
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">🕐</div>
+        Sat & Sun: 9am–5pm (Weekdays by request)
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">🐾</div>
+        All breeds welcome — big or small!
+      </div>
+    </div>
+  </div>
+  <div class="booking-form">
+    <h3>🐾 Book Your Appointment</h3>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" placeholder="Sarah Johnson">
+      </div>
+      <div class="form-group">
+        <label>Phone Number</label>
+        <input type="tel" placeholder="(325) 555-0000">
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Dog's Name</label>
+        <input type="text" placeholder="Buddy">
+      </div>
+      <div class="form-group">
+        <label>Dog's Breed</label>
+        <input type="text" placeholder="Golden Retriever">
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Service Needed</label>
+      <select>
+        <option>Bath & Brush — From $50</option>
+        <option>Full Groom — From $75</option>
+        <option>Nail Trim — From $15</option>
+        <option>Breed Style Cut — From $85</option>
+        <option>Puppy's First Groom — From $45</option>
+        <option>Not sure — please advise</option>
+      </select>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Preferred Date</label>
+        <input type="date">
+      </div>
+      <div class="form-group">
+        <label>Preferred Time</label>
+        <select>
+          <option>9:00 AM</option>
+          <option>10:00 AM</option>
+          <option>11:00 AM</option>
+          <option>12:00 PM</option>
+          <option>1:00 PM</option>
+          <option>2:00 PM</option>
+          <option>3:00 PM</option>
+          <option>4:00 PM</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Your Address (we come to you!)</label>
+      <input type="text" placeholder="123 Main St, Abilene, TX">
+    </div>
+    <button class="submit-btn">🐾 Request Appointment</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">K-9 to 5 🐾</div>
+  <div class="footer-copy">© 2025 K-9 to 5 Mobile Dog Grooming, Abilene TX. All rights reserved.</div>
+  <div class="footer-social">
+    <a class="social-btn" href="#">📘</a>
+    <a class="social-btn" href="#">📸</a>
+  </div>
+</footer>
+
+</body>
+</html>
